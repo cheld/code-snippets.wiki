@@ -1,27 +1,30 @@
-Hallo allerseits,
+ Do not delete or change any of the following text. --
 
-hiermit laden wir euch zur Terminserie der Sprint Plannings des Feature Team 1 - The Fog ein.
+When it's time, join your Webex meeting here.
 
-Agenda:
-Der PO erklärt das Ziel
-Wir knöpfen wir uns die Storys vor, die dem PO am wichtigsten sind (d.h. auf das Ziel einzahlen) und klären offene Punkte
-Dann entscheidet das Team, welche der Stories, die die Definition of Ready erfüllen, in den Sprint genommen werden.
-
-Vielen Dank für eure Teilnahme und beste Grüße
-Christoph Bernhardt und Stephan Schuler
+Meeting number (access code): 649 370 724
+Join meeting https://conference.webex.com/conference/j.php?MTID=m968f7119a5d4af61a180423e445a2eee 
+Join by phone Germany Free:  0800-183-0334 und Meeting Number 649 370 724#
 
 
-Einwahldaten:
-
-Meeting number (access code): 647 740 048
-
-Join meeting<https://conference.webex.com/conference/j.php?MTID=mce74b455021829f85e2a3bcbf4e009de>
 
 Join by phone
-0800-183-0334 Germany Toll Free
-Global call-in numbers: https://conference.webex.com/conference/globalcallin.php?MTID=m188daeb26bf8aaac0718bca157f1f6d6
-Toll-free calling restrictions: https://www.webex.com/pdf/tollfree_restrictions.pdf
+Tap to call in from a mobile device (attendees only)
+0800-183-0334<tel:0800-183-0334,,*01*649370724%23%23*01*> Germany Toll Free
+Global call-in numbers<https://conference.webex.com/conference/globalcallin.php?MTID=m2df78332e065d78f38e229d1926353b2>  |  Toll-free calling restrictions<https://www.webex.com/pdf/tollfree_restrictions.pdf>
 
-Join from a video system or application
-Dial 647740048@conference.webex.com
-You can also dial 173.243.2.68 and enter your meeting number.
+===================================================================
+Hallo allerseits,
+
+hiermit laden wir Sie / Euch zur weiteren Terminserie der Sprint Reviews des Plattform Teams ein (bis 30.06.2020).
+
+Vielen Dank für Ihre / Eure Teilnahme und beste Grüße
+
+
+Michael Kronenberger 
+Projektcontrolling RCM-Projekte 
+findic gmbh a zeb.group.company im Auftrag der DZ BANK AG 
+Kurze Mühren 20 
+20085 Hamburg 
+Telefon: +49 69 7447 94049 
+@Mail: Michael.Kronenberger/EXTERN/Frankfurt/DZ BANK 
