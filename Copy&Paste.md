@@ -1,1 +1,1 @@
-xx
+./yq e '(.dependencies.[] | select(.name == "aggregation-service").version) |= "xxx"' Chart.yaml
